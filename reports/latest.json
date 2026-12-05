@@ -1,164 +1,164 @@
 {
   "meta": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-05T07:59:41.321Z",
+    "generatedAt": "2026-12-05T20:39:45.282Z",
     "refreshIntervalSeconds": 60,
-    "buildDurationMs": 6947,
+    "buildDurationMs": 6878,
     "overallState": "degraded"
   },
   "network": {
     "health": "ok",
-    "slot": 477701563,
-    "blockHeight": 455711760,
-    "transactionCount": 569816768939,
-    "totalTps": 1356.63,
-    "nonVoteTps": 1356.63,
-    "slotTimeMs": 213.97,
-    "epoch": 1105,
-    "epochProgressPct": 79.07,
-    "slotsRemaining": 90437,
+    "slot": 477914917,
+    "blockHeight": 455924763,
+    "transactionCount": 569908637720,
+    "totalTps": 1949.72,
+    "nonVoteTps": 1949.72,
+    "slotTimeMs": 213.21,
+    "epoch": 1106,
+    "epochProgressPct": 28.45,
+    "slotsRemaining": 309083,
     "medianTransactionFeeLamports": null,
     "medianPriorityFeeMicroLamports": 0,
-    "circulatingSupplySol": 593002387.73,
-    "totalSupplySol": 638710281.23,
+    "circulatingSupplySol": 593057144.66,
+    "totalSupplySol": 638771064.9,
     "sampledActiveSigners": null,
-    "sampleWindowSlots": 3365
+    "sampleWindowSlots": 3377
   },
   "validators": {
-    "activeCount": 639,
-    "delinquentCount": 34,
-    "delinquentStakePct": 0.066,
-    "activeStakeSol": 420103658.44,
-    "delinquentStakeSol": 277558.58,
-    "top10StakePct": 24.69,
+    "activeCount": 638,
+    "delinquentCount": 36,
+    "delinquentStakePct": 0.06,
+    "activeStakeSol": 415871088.31,
+    "delinquentStakeSol": 247790.02,
+    "top10StakePct": 24.77,
     "superminorityValidatorCount": 18,
-    "weightedCommissionPct": 26.35,
+    "weightedCommissionPct": 26.58,
     "top": [
       {
         "voteAccount": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stakeSol": 16534505.1,
-        "stakeSharePct": 3.936,
+        "stakeSol": 16348281.47,
+        "stakeSharePct": 3.931,
         "commissionPct": 0,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stakeSol": 15961737.2,
-        "stakeSharePct": 3.799,
+        "stakeSol": 16113944.76,
+        "stakeSharePct": 3.875,
         "commissionPct": 7,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stakeSol": 11618887.21,
-        "stakeSharePct": 2.766,
+        "stakeSol": 11313499.25,
+        "stakeSharePct": 2.72,
         "commissionPct": 0,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stakeSol": 10148857.5,
-        "stakeSharePct": 2.416,
+        "stakeSol": 10150719.04,
+        "stakeSharePct": 2.441,
         "commissionPct": 0,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stakeSol": 9955169.95,
-        "stakeSharePct": 2.37,
+        "stakeSol": 10001630.23,
+        "stakeSharePct": 2.405,
         "commissionPct": 10,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stakeSol": 9122521.51,
-        "stakeSharePct": 2.171,
+        "stakeSol": 9016645.79,
+        "stakeSharePct": 2.168,
         "commissionPct": 7,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stakeSol": 8883101.9,
-        "stakeSharePct": 2.115,
+        "stakeSol": 8863798,
+        "stakeSharePct": 2.131,
         "commissionPct": 5,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stakeSol": 8082522.23,
-        "stakeSharePct": 1.924,
+        "stakeSol": 7924551.75,
+        "stakeSharePct": 1.906,
         "commissionPct": 7,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stakeSol": 6950724.91,
-        "stakeSharePct": 1.655,
+        "stakeSol": 6929094.58,
+        "stakeSharePct": 1.666,
         "commissionPct": 0,
-        "lastVote": 477701562,
-        "delinquent": false
-      },
-      {
-        "voteAccount": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
-        "identity": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-        "stakeSol": 6473753.79,
-        "stakeSharePct": 1.541,
-        "commissionPct": 5,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stakeSol": 6315698.12,
-        "stakeSharePct": 1.503,
+        "stakeSol": 6367829.91,
+        "stakeSharePct": 1.531,
         "commissionPct": 5,
-        "lastVote": 477701562,
+        "lastVote": 477914916,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
+        "identity": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
+        "stakeSol": 6359804.87,
+        "stakeSharePct": 1.529,
+        "commissionPct": 5,
+        "lastVote": 477914916,
         "delinquent": false
       },
       {
         "voteAccount": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
         "identity": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
-        "stakeSol": 6015391.72,
-        "stakeSharePct": 1.432,
+        "stakeSol": 6010180.52,
+        "stakeSharePct": 1.445,
         "commissionPct": 10,
-        "lastVote": 477701555,
+        "lastVote": 477914909,
         "delinquent": false
       }
     ]
   },
   "market": {
-    "solPriceUsd": 57.7,
-    "solChange24hPct": -13.704032598986412,
-    "solMarketCapUsd": 34212505664.945087,
-    "solVolume24hUsd": 9953929466.392385,
-    "tvlUsd": 4015499738.9181776,
-    "tvlChange1dPct": -10.27,
-    "stablecoinSupplyUsd": 12040742945.674053,
-    "dexVolume24hUsd": 2383109754.9100003,
-    "dexChange1dPct": -5.91,
-    "ecosystemFees24hUsd": 8715257.859999998,
+    "solPriceUsd": 56.48,
+    "solChange24hPct": -8.567472469815325,
+    "solMarketCapUsd": 33471407087.45605,
+    "solVolume24hUsd": 9923957654.915565,
+    "tvlUsd": 3934956899.188831,
+    "tvlChange1dPct": -12,
+    "stablecoinSupplyUsd": 11858381554.906021,
+    "dexVolume24hUsd": 2356731885.9100003,
+    "dexChange1dPct": -6.95,
+    "ecosystemFees24hUsd": 8633563.499999996,
     "networkFees24hUsd": 387224,
-    "mevTips24hUsd": 227759,
-    "realEconomicValue24hUsd": 614983,
-    "rwaTvlUsd": 246947777.66,
+    "mevTips24hUsd": 220440,
+    "realEconomicValue24hUsd": 607664,
+    "rwaTvlUsd": 239432485.92,
     "tokenizedEquitiesTvlUsd": null
   },
   "ecosystem": {
@@ -166,203 +166,203 @@
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvlUsd": 995405475.4493622,
-        "change1dPct": -6.710814585400726,
-        "change7dPct": -12.033305424954676,
+        "tvlUsd": 976207046.1172649,
+        "change1dPct": -6.202259725212173,
+        "change7dPct": -13.011211684669561,
         "url": "https://kamino.com/"
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvlUsd": 865915234.5977392,
-        "change1dPct": -6.5214923919292005,
-        "change7dPct": -9.4045554626356,
+        "tvlUsd": 856517995.0389907,
+        "change1dPct": -3.642812646291077,
+        "change7dPct": -9.86787875588665,
         "url": "https://jup.ag/?ref=f6y1ryr2snn3"
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvlUsd": 800452717.62531,
-        "change1dPct": -31.31073704566127,
-        "change7dPct": -36.64700383639524,
+        "tvlUsd": 772650823.1841371,
+        "change1dPct": -27.63928540918124,
+        "change7dPct": -38.255833300288344,
         "url": "https://www.sanctum.so"
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvlUsd": 640731731.2793403,
-        "change1dPct": -15.378708753603604,
-        "change7dPct": -18.96178237933745,
+        "tvlUsd": 639216436.1571707,
+        "change1dPct": -12.830533838775324,
+        "change7dPct": -17.373224086813593,
         "url": "https://raydium.io"
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvlUsd": 578231660.9488075,
-        "change1dPct": -15.776109596463357,
-        "change7dPct": -19.595995860834236,
+        "tvlUsd": 558597677.0088557,
+        "change1dPct": -11.047560338584645,
+        "change7dPct": -21.37475244517131,
         "url": "https://jito.network"
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvlUsd": 529609324.6015363,
-        "change1dPct": -16.15212459979017,
-        "change7dPct": -27.617391328031005,
+        "tvlUsd": 513920150.31424123,
+        "change1dPct": -11.549621900236389,
+        "change7dPct": -29.081347835335734,
         "url": "https://www.binance.com/en/solana-staking"
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvlUsd": 496724756.36177075,
-        "change1dPct": -9.632741669870839,
-        "change7dPct": -12.433645111653604,
+        "tvlUsd": 483729665.4446646,
+        "change1dPct": -8.72861498808669,
+        "change7dPct": -14.150166602429564,
         "url": "https://jup.ag/?ref=f6y1ryr2snn3"
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvlUsd": 348542366.43622303,
-        "change1dPct": -4.931401331003968,
-        "change7dPct": -8.331270105698977,
+        "tvlUsd": 347877008.1241345,
+        "change1dPct": -4.330054001491206,
+        "change7dPct": -9.04538356681664,
         "url": "https://sentora.com/"
       },
       {
         "name": "CCIP",
         "category": "Bridge",
-        "tvlUsd": 289747426.6116393,
-        "change1dPct": -5.184281591959447,
-        "change7dPct": -8.131169036242511,
+        "tvlUsd": 286962957.49716437,
+        "change1dPct": -2.0836930042778476,
+        "change7dPct": -5.942507005931375,
         "url": "https://chain.link/cross-chain"
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvlUsd": 269125360.1451902,
-        "change1dPct": -16.49037390267253,
-        "change7dPct": -28.444915718987957,
+        "tvlUsd": 261141923.17402917,
+        "change1dPct": -10.21382514471982,
+        "change7dPct": -29.563064723084622,
         "url": "https://jup.ag/?ref=f6y1ryr2snn3"
-      },
-      {
-        "name": "Forward Industries SOL",
-        "category": "Liquid Staking",
-        "tvlUsd": 238947789.9623831,
-        "change1dPct": -11.57531839298268,
-        "change7dPct": -15.775660919439034,
-        "url": "https://www.forwardindustries.com/"
       },
       {
         "name": "Huma",
         "category": "RWA",
-        "tvlUsd": 238040828.6165814,
-        "change1dPct": -8.228021996151895,
-        "change7dPct": 4.83943574919212,
+        "tvlUsd": 230518755.60567385,
+        "change1dPct": -2.1076061566107,
+        "change7dPct": 2.650572760766565,
         "url": "https://app.huma.finance"
       },
       {
         "name": "Orca DEX",
         "category": "Dexs",
-        "tvlUsd": 202027841.0957719,
-        "change1dPct": -8.398237739333808,
-        "change7dPct": -12.170809976777804,
+        "tvlUsd": 201647699.77618527,
+        "change1dPct": -8.738168929855902,
+        "change7dPct": -11.562256363216974,
         "url": "https://www.orca.so"
-      },
-      {
-        "name": "PumpSwap",
-        "category": "Dexs",
-        "tvlUsd": 187940557.22713047,
-        "change1dPct": -19.22057480445484,
-        "change7dPct": -24.053846989109402,
-        "url": "https://swap.pump.fun"
       },
       {
         "name": "Solstice",
         "category": "Basis Trading",
-        "tvlUsd": 187443513.29713053,
-        "change1dPct": -0.013795152049709714,
-        "change7dPct": -6.771933960575055,
+        "tvlUsd": 187504308.23275518,
+        "change1dPct": 0.019830896008187437,
+        "change7dPct": -6.748234879798176,
         "url": "https://solstice.finance/"
+      },
+      {
+        "name": "PumpSwap",
+        "category": "Dexs",
+        "tvlUsd": 157408620.0524025,
+        "change1dPct": -31.489348612679493,
+        "change7dPct": -34.671146623545084,
+        "url": "https://swap.pump.fun"
+      },
+      {
+        "name": "Marinade Native",
+        "category": "Staking Pool",
+        "tvlUsd": 142457460.38310948,
+        "change1dPct": -10.403889245203473,
+        "change7dPct": -21.985973294359084,
+        "url": "https://app.marinade.finance/"
       }
     ],
     "rwaProtocols": [
       {
         "name": "Huma",
         "category": "RWA",
-        "tvlUsd": 238040828.6165814,
-        "change1dPct": -8.228021996151895,
-        "change7dPct": 4.83943574919212,
+        "tvlUsd": 230518755.60567385,
+        "change1dPct": -2.1076061566107,
+        "change7dPct": 2.650572760766565,
         "url": "https://app.huma.finance"
       },
       {
         "name": "International Stable Currency",
         "category": "RWA",
-        "tvlUsd": 2383727.597876384,
-        "change1dPct": -1.342883537898544,
-        "change7dPct": -1.0998873120098551,
+        "tvlUsd": 2384918.281964056,
+        "change1dPct": -0.9019931436933462,
+        "change7dPct": -0.519759099770539,
         "url": ""
       },
       {
         "name": "Mansory",
         "category": "RWA",
-        "tvlUsd": 2104788.2904294943,
-        "change1dPct": -6.100744909752692,
-        "change7dPct": -8.338352333693592,
+        "tvlUsd": 2084501.5329188136,
+        "change1dPct": -4.825416269310523,
+        "change7dPct": -8.55507757137029,
         "url": "https://www.mansory.com/"
       },
       {
         "name": "Exceed Finance exUSDC",
         "category": "RWA",
-        "tvlUsd": 1894075.201153095,
-        "change1dPct": 0.06166775295956484,
-        "change7dPct": 0.22537228676414145,
+        "tvlUsd": 1894216.071601121,
+        "change1dPct": 0.03315646328792354,
+        "change7dPct": 0.21449524366997252,
         "url": "https://www.exceed.finance/"
       },
       {
         "name": "Byzanlink RWA Markets",
         "category": "RWA",
-        "tvlUsd": 961834.9925102564,
-        "change1dPct": 0.26050324261706237,
-        "change7dPct": 0.2559254225306091,
+        "tvlUsd": 961816.8539805902,
+        "change1dPct": -0.0008750937302011152,
+        "change7dPct": 0.24454229592700472,
         "url": "https://markets.byzanlink.com"
       },
       {
         "name": "KAIO",
         "category": "RWA",
-        "tvlUsd": 774584.4798096245,
-        "change1dPct": -1.1944607133681018,
-        "change7dPct": -1.2065263667245318,
+        "tvlUsd": 774573.7394501573,
+        "change1dPct": 0.007063094420004745,
+        "change7dPct": -1.2123904321389603,
         "url": "https://www.kaio.xyz/"
       },
       {
         "name": "Solayer USD",
         "category": "RWA",
-        "tvlUsd": 637526.5167143395,
-        "change1dPct": 0.024106663219882307,
-        "change7dPct": -0.032542013729369046,
+        "tvlUsd": 637488.7254223821,
+        "change1dPct": 0.013032258432673416,
+        "change7dPct": -0.04151546384059657,
         "url": "https://solayer.org"
       },
       {
         "name": "Credible Finance",
         "category": "RWA",
-        "tvlUsd": 139231.14955579766,
-        "change1dPct": -0.005931673704168361,
-        "change7dPct": -42.3268477554803,
+        "tvlUsd": 165035.01824057323,
+        "change1dPct": 18.54732889760527,
+        "change7dPct": -31.612201537314206,
         "url": "https://credible.finance/"
       },
       {
         "name": "TruCore",
         "category": "RWA",
-        "tvlUsd": 11179.8118886723,
-        "change1dPct": -0.008158185098764648,
-        "change7dPct": 0.1274899944323522,
+        "tvlUsd": 11179.09155169131,
+        "change1dPct": -0.0084177080378538,
+        "change7dPct": 0.12351531121170467,
         "url": "https://app.truyields.com"
       },
       {
         "name": "Credix",
         "category": "RWA",
-        "tvlUsd": 0.9999897498330013,
-        "change1dPct": 0.018002650856118407,
-        "change7dPct": 0.008368261396810794,
+        "tvlUsd": 0.9998119976,
+        "change1dPct": 0.00470774312233857,
+        "change7dPct": -0.013936935123197713,
         "url": "https://credix.finance"
       }
     ],
@@ -831,12 +831,12 @@
       {
         "timestamp": 1796342400,
         "date": "2026-12-04",
-        "tvlUsd": 4444754114
+        "tvlUsd": 4444754113
       },
       {
         "timestamp": 1796428800,
         "date": "2026-12-05",
-        "tvlUsd": 3988307715
+        "tvlUsd": 3911178458
       }
     ]
   },
@@ -846,8 +846,8 @@
       "severity": "critical",
       "metric": "tvlChange1dPct",
       "title": "Large TVL change",
-      "detail": "Observed 24-hour change: -10.27%.",
-      "observed": -10.27,
+      "detail": "Observed 24-hour change: -12.00%.",
+      "observed": -12,
       "threshold": 5
     },
     {
@@ -855,8 +855,8 @@
       "severity": "warning",
       "metric": "solChange24hPct",
       "title": "Large SOL price move",
-      "detail": "Observed 24-hour change: -13.70%.",
-      "observed": -13.704032598986412,
+      "detail": "Observed 24-hour change: -8.57%.",
+      "observed": -8.567472469815325,
       "threshold": 8
     },
     {
@@ -875,8 +875,8 @@
       "label": "Solana JSON-RPC",
       "url": "https://api.mainnet-beta.solana.com",
       "state": "degraded",
-      "fetchedAt": "2026-12-05T07:59:41.321Z",
-      "latencyMs": 6947,
+      "fetchedAt": "2026-12-05T20:39:45.281Z",
+      "latencyMs": 6877,
       "error": "Block fee sample was unavailable"
     },
     {
@@ -884,8 +884,8 @@
       "label": "CoinGecko keyless API",
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
       "state": "ok",
-      "fetchedAt": "2026-12-05T07:59:34.435Z",
-      "latencyMs": 61,
+      "fetchedAt": "2026-12-05T20:39:38.473Z",
+      "latencyMs": 68,
       "error": null
     },
     {
@@ -893,8 +893,8 @@
       "label": "DeFiLlama TVL, stablecoins, volumes and fees",
       "url": "https://api.llama.fi/v2/historicalChainTvl/Solana",
       "state": "ok",
-      "fetchedAt": "2026-12-05T07:59:34.651Z",
-      "latencyMs": 276,
+      "fetchedAt": "2026-12-05T20:39:38.622Z",
+      "latencyMs": 217,
       "error": null
     },
     {
@@ -903,7 +903,7 @@
       "url": "https://solana.com/news/rss.xml",
       "state": "unavailable",
       "fetchedAt": null,
-      "latencyMs": 89,
+      "latencyMs": 103,
       "error": "HTTP 429 from solana.com"
     },
     {
@@ -911,8 +911,8 @@
       "label": "Solana Improvement Documents",
       "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md",
       "state": "ok",
-      "fetchedAt": "2026-12-05T07:59:34.443Z",
-      "latencyMs": 63,
+      "fetchedAt": "2026-12-05T20:39:38.466Z",
+      "latencyMs": 56,
       "error": null
     }
   ],
