@@ -1,35 +1,35 @@
 {
   "meta": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-08T18:42:53.120Z",
+    "generatedAt": "2026-12-09T11:38:53.206Z",
     "refreshIntervalSeconds": 60,
-    "buildDurationMs": 6869,
+    "buildDurationMs": 5385,
     "overallState": "degraded"
   },
   "network": {
     "health": "ok",
-    "slot": 479096972,
-    "blockHeight": 457105647,
-    "transactionCount": 570333607652,
-    "totalTps": 1896.32,
-    "nonVoteTps": 1896.32,
-    "slotTimeMs": 213.78,
+    "slot": 479382529,
+    "blockHeight": 457390737,
+    "transactionCount": 570425123535,
+    "totalTps": 859.6,
+    "nonVoteTps": 859.6,
+    "slotTimeMs": 212.58,
     "epoch": 1109,
-    "epochProgressPct": 2.08,
-    "slotsRemaining": 423028,
+    "epochProgressPct": 68.18,
+    "slotsRemaining": 137471,
     "medianTransactionFeeLamports": null,
     "medianPriorityFeeMicroLamports": 0,
-    "circulatingSupplySol": 593866544.53,
-    "totalSupplySol": 638952787.4,
+    "circulatingSupplySol": 593866112.63,
+    "totalSupplySol": 638952540.42,
     "sampledActiveSigners": null,
-    "sampleWindowSlots": 3368
+    "sampleWindowSlots": 3387
   },
   "validators": {
-    "activeCount": 635,
-    "delinquentCount": 39,
-    "delinquentStakePct": 0.085,
-    "activeStakeSol": 412446372.9,
-    "delinquentStakeSol": 349101.73,
+    "activeCount": 636,
+    "delinquentCount": 38,
+    "delinquentStakePct": 0.054,
+    "activeStakeSol": 412571730.61,
+    "delinquentStakeSol": 223744.02,
     "top10StakePct": 25.09,
     "superminorityValidatorCount": 18,
     "weightedCommissionPct": 26.76,
@@ -38,54 +38,54 @@
         "voteAccount": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
         "stakeSol": 16257790.43,
-        "stakeSharePct": 3.942,
+        "stakeSharePct": 3.941,
         "commissionPct": 0,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
         "voteAccount": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
         "stakeSol": 16202295.93,
-        "stakeSharePct": 3.928,
+        "stakeSharePct": 3.927,
         "commissionPct": 7,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
         "voteAccount": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
         "stakeSol": 11349122.58,
-        "stakeSharePct": 2.752,
+        "stakeSharePct": 2.751,
         "commissionPct": 0,
-        "lastVote": 479096969,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
         "voteAccount": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
         "stakeSol": 10218770.21,
-        "stakeSharePct": 2.478,
+        "stakeSharePct": 2.477,
         "commissionPct": 10,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
         "voteAccount": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
         "stakeSol": 10157192.36,
-        "stakeSharePct": 2.463,
+        "stakeSharePct": 2.462,
         "commissionPct": 0,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
         "voteAccount": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
         "stakeSol": 9023233.39,
-        "stakeSharePct": 2.188,
+        "stakeSharePct": 2.187,
         "commissionPct": 7,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
@@ -94,16 +94,16 @@
         "stakeSol": 8889432.5,
         "stakeSharePct": 2.155,
         "commissionPct": 5,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
         "voteAccount": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
         "stakeSol": 7941889.65,
-        "stakeSharePct": 1.926,
+        "stakeSharePct": 1.925,
         "commissionPct": 7,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
@@ -112,7 +112,7 @@
         "stakeSol": 7033698.69,
         "stakeSharePct": 1.705,
         "commissionPct": 0,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
@@ -121,7 +121,7 @@
         "stakeSol": 6421685.42,
         "stakeSharePct": 1.557,
         "commissionPct": 5,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       },
       {
@@ -130,35 +130,35 @@
         "stakeSol": 6071527.81,
         "stakeSharePct": 1.472,
         "commissionPct": 10,
-        "lastVote": 479096964,
+        "lastVote": 479382521,
         "delinquent": false
       },
       {
         "voteAccount": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
         "identity": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
         "stakeSol": 4477329.99,
-        "stakeSharePct": 1.086,
+        "stakeSharePct": 1.085,
         "commissionPct": 100,
-        "lastVote": 479096971,
+        "lastVote": 479382528,
         "delinquent": false
       }
     ]
   },
   "market": {
-    "solPriceUsd": 60.93,
-    "solChange24hPct": 0.8529746535401688,
-    "solMarketCapUsd": 36219595195.721886,
-    "solVolume24hUsd": 2947089897.449959,
-    "tvlUsd": 4148684522.5549936,
-    "tvlChange1dPct": -1.49,
-    "stablecoinSupplyUsd": 13142562049.989403,
-    "dexVolume24hUsd": 1436867633.91,
-    "dexChange1dPct": 19.61,
-    "ecosystemFees24hUsd": 6397779.629999998,
-    "networkFees24hUsd": 326233,
-    "mevTips24hUsd": 85402,
-    "realEconomicValue24hUsd": 411635,
-    "rwaTvlUsd": 268508586.09,
+    "solPriceUsd": 60.9,
+    "solChange24hPct": 0.7503567148962133,
+    "solMarketCapUsd": 36163228716.38688,
+    "solVolume24hUsd": 2817933454.433844,
+    "tvlUsd": 4190492264.306798,
+    "tvlChange1dPct": 1.32,
+    "stablecoinSupplyUsd": 12891649193.154291,
+    "dexVolume24hUsd": 1211550350.04,
+    "dexChange1dPct": -15.68,
+    "ecosystemFees24hUsd": 5831613.349999996,
+    "networkFees24hUsd": 294447,
+    "mevTips24hUsd": 83487,
+    "realEconomicValue24hUsd": 377934,
+    "rwaTvlUsd": 268901786.26,
     "tokenizedEquitiesTvlUsd": null
   },
   "ecosystem": {
@@ -166,121 +166,121 @@
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvlUsd": 993518202.6985321,
-        "change1dPct": -0.3253252916848197,
-        "change7dPct": -11.67466579810312,
+        "tvlUsd": 994459353.1659676,
+        "change1dPct": -0.573036287599777,
+        "change7dPct": -10.53454408737558,
         "url": "https://kamino.com/"
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvlUsd": 874251962.8623958,
-        "change1dPct": -1.272050361328752,
-        "change7dPct": -13.119942742080838,
+        "tvlUsd": 885232977.9325564,
+        "change1dPct": 0.781258004626892,
+        "change7dPct": -12.532925935755259,
         "url": "https://jup.ag/?ref=f6y1ryr2snn3"
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvlUsd": 810922943.8562973,
-        "change1dPct": -1.995203743779129,
-        "change7dPct": -37.15192026362304,
+        "tvlUsd": 868380804.498314,
+        "change1dPct": 5.876393975636859,
+        "change7dPct": -32.67271202464998,
         "url": "https://www.sanctum.so"
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvlUsd": 671514267.736589,
-        "change1dPct": -2.739781524726041,
-        "change7dPct": -16.281945921835742,
+        "tvlUsd": 676501752.6998384,
+        "change1dPct": 0.9992805909377438,
+        "change7dPct": -14.540302552625079,
         "url": "https://raydium.io"
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvlUsd": 591038746.3279036,
-        "change1dPct": -2.368009472136862,
-        "change7dPct": -20.082929702690237,
+        "tvlUsd": 601469939.8873059,
+        "change1dPct": 0.060132760394736806,
+        "change7dPct": -17.751322233005922,
         "url": "https://jito.network"
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvlUsd": 530119704.4247904,
-        "change1dPct": -1.05089598003849,
-        "change7dPct": -24.221268372345534,
+        "tvlUsd": 542288129.30506,
+        "change1dPct": 2.9785239058538906,
+        "change7dPct": -21.8831852464471,
         "url": "https://www.binance.com/en/solana-staking"
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvlUsd": 510439911.8236022,
-        "change1dPct": -3.3286360552281877,
-        "change7dPct": -13.089705912835768,
+        "tvlUsd": 523805368.25166285,
+        "change1dPct": 1.8610954048252353,
+        "change7dPct": -10.767066884139183,
         "url": "https://jup.ag/?ref=f6y1ryr2snn3"
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvlUsd": 352359640.67908937,
-        "change1dPct": -0.39125531474907405,
-        "change7dPct": -8.503284565117681,
+        "tvlUsd": 353615573.73860353,
+        "change1dPct": -0.37268813332667605,
+        "change7dPct": -8.30923109268224,
         "url": "https://sentora.com/"
       },
       {
         "name": "CCIP",
         "category": "Bridge",
-        "tvlUsd": 291080870.2922203,
-        "change1dPct": -1.1664372484759156,
-        "change7dPct": -3.832326672307346,
+        "tvlUsd": 291598434.7730291,
+        "change1dPct": 0.6978934746403809,
+        "change7dPct": -5.825393462721834,
         "url": "https://chain.link/cross-chain"
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvlUsd": 282543427.69581896,
-        "change1dPct": -0.6146819099035525,
-        "change7dPct": -26.603225990653797,
+        "tvlUsd": 285175608.1193758,
+        "change1dPct": 0.18480922916941722,
+        "change7dPct": -25.36961493386235,
         "url": "https://jup.ag/?ref=f6y1ryr2snn3"
       },
       {
         "name": "Huma",
         "category": "RWA",
-        "tvlUsd": 260523650.67080498,
-        "change1dPct": 7.745673271045092,
-        "change7dPct": -2.623573721955765,
+        "tvlUsd": 260826994.74713272,
+        "change1dPct": 0.6047723127250606,
+        "change7dPct": -4.49440955034683,
         "url": "https://app.huma.finance"
       },
       {
         "name": "PumpSwap",
         "category": "Dexs",
-        "tvlUsd": 208197447.2623108,
-        "change1dPct": -2.1123878518623656,
-        "change7dPct": -18.65954322485382,
+        "tvlUsd": 212837965.69025812,
+        "change1dPct": 2.1935255761175227,
+        "change7dPct": -14.266996502408787,
         "url": "https://swap.pump.fun"
       },
       {
         "name": "Orca DEX",
         "category": "Dexs",
-        "tvlUsd": 200474380.89998472,
-        "change1dPct": -4.524007842323314,
-        "change7dPct": -12.058001760700094,
+        "tvlUsd": 201880383.39876664,
+        "change1dPct": 0.30924786729215725,
+        "change7dPct": -12.937406025536305,
         "url": "https://www.orca.so"
       },
       {
         "name": "Solstice",
         "category": "Basis Trading",
-        "tvlUsd": 185379694.11844,
-        "change1dPct": -1.1339206854642896,
-        "change7dPct": -1.1029395247612257,
+        "tvlUsd": 185439867.1302095,
+        "change1dPct": -1.0828788089505963,
+        "change7dPct": -1.059263799278483,
         "url": "https://solstice.finance/"
       },
       {
         "name": "Marinade Native",
         "category": "Staking Pool",
-        "tvlUsd": 151361004.71313357,
-        "change1dPct": -0.9039016681046235,
-        "change7dPct": -20.167557157969227,
+        "tvlUsd": 152687494.11499357,
+        "change1dPct": 1.4831298595706244,
+        "change7dPct": -19.10662057730758,
         "url": "https://app.marinade.finance/"
       }
     ],
@@ -288,81 +288,81 @@
       {
         "name": "Huma",
         "category": "RWA",
-        "tvlUsd": 260523650.67080498,
-        "change1dPct": 7.745673271045092,
-        "change7dPct": -2.623573721955765,
+        "tvlUsd": 260826994.74713272,
+        "change1dPct": 0.6047723127250606,
+        "change7dPct": -4.49440955034683,
         "url": "https://app.huma.finance"
       },
       {
         "name": "Mansory",
         "category": "RWA",
-        "tvlUsd": 2189024.8746687216,
-        "change1dPct": 0.1662176607581216,
-        "change7dPct": -5.212962241834134,
+        "tvlUsd": 2192037.059353247,
+        "change1dPct": 0.08039629075878452,
+        "change7dPct": -5.615383777840904,
         "url": "https://www.mansory.com/"
       },
       {
         "name": "Exceed Finance exUSDC",
         "category": "RWA",
-        "tvlUsd": 1896063.862761824,
-        "change1dPct": 0.03961986253058569,
-        "change7dPct": 0.2268686708474661,
+        "tvlUsd": 1896169.003547438,
+        "change1dPct": 0.02640975918157551,
+        "change7dPct": 0.21538514026502753,
         "url": "https://www.exceed.finance/"
       },
       {
         "name": "International Stable Currency",
         "category": "RWA",
-        "tvlUsd": 1370379.439390413,
-        "change1dPct": 1.9856547705363568,
-        "change7dPct": -42.92763219823962,
+        "tvlUsd": 1457796.0049932536,
+        "change1dPct": 7.384054783200028,
+        "change7dPct": -39.61451584277802,
         "url": ""
       },
       {
         "name": "Byzanlink RWA Markets",
         "category": "RWA",
-        "tvlUsd": 961818.1237074861,
-        "change1dPct": 0.008550946403104831,
-        "change7dPct": 0.25746510239672205,
+        "tvlUsd": 961774.5595219719,
+        "change1dPct": -0.0037614468663491607,
+        "change7dPct": 0.25348198565870916,
         "url": "https://markets.byzanlink.com"
       },
       {
         "name": "KAIO",
         "category": "RWA",
-        "tvlUsd": 774651.7314363931,
-        "change1dPct": 0.012373553764660983,
-        "change7dPct": -1.2024248722627249,
+        "tvlUsd": 774539.6787276461,
+        "change1dPct": -0.005999071741513262,
+        "change7dPct": -1.209256729971699,
         "url": "https://www.kaio.xyz/"
       },
       {
         "name": "Solayer USD",
         "category": "RWA",
-        "tvlUsd": 635372.0050210198,
-        "change1dPct": -0.10582993002175556,
-        "change7dPct": -0.3435671125005797,
+        "tvlUsd": 634870.0764631444,
+        "change1dPct": -0.07029907708241012,
+        "change7dPct": -0.4018217423564039,
         "url": "https://solayer.org"
       },
       {
         "name": "Credible Finance",
         "category": "RWA",
-        "tvlUsd": 146436.2675881321,
-        "change1dPct": -8.483487967286436,
-        "change7dPct": -39.56585266262644,
+        "tvlUsd": 146416.54019547088,
+        "change1dPct": -0.008997113064751261,
+        "change7dPct": -39.57154035601924,
         "url": "https://credible.finance/"
       },
       {
         "name": "TruCore",
         "category": "RWA",
-        "tvlUsd": 11188.118058307049,
-        "change1dPct": 0.01397868842718708,
-        "change7dPct": 0.06698743238298732,
+        "tvlUsd": 11187.591366984208,
+        "change1dPct": 0.0012971636871270675,
+        "change7dPct": 0.0663324808105159,
         "url": "https://app.truyields.com"
       },
       {
         "name": "Credix",
         "category": "RWA",
-        "tvlUsd": 0.9999079992000001,
-        "change1dPct": 0.00663351464223183,
-        "change7dPct": 0.012200041672173256,
+        "tvlUsd": 0.9998375366363038,
+        "change1dPct": -0.007390870241991365,
+        "change7dPct": 0.0006741851475595695,
         "url": "https://credix.finance"
       }
     ],
@@ -389,454 +389,454 @@
   "history": {
     "tvl": [
       {
-        "timestamp": 1788998400,
-        "date": "2026-09-10",
-        "tvlUsd": 5861821606
-      },
-      {
         "timestamp": 1789084800,
         "date": "2026-09-11",
-        "tvlUsd": 5756363776
+        "tvlUsd": 5756366522
       },
       {
         "timestamp": 1789171200,
         "date": "2026-09-12",
-        "tvlUsd": 5903730564
+        "tvlUsd": 5903733479
       },
       {
         "timestamp": 1789257600,
         "date": "2026-09-13",
-        "tvlUsd": 5910645511
+        "tvlUsd": 5910648411
       },
       {
         "timestamp": 1789344000,
         "date": "2026-09-14",
-        "tvlUsd": 5840221785
+        "tvlUsd": 5840224619
       },
       {
         "timestamp": 1789430400,
         "date": "2026-09-15",
-        "tvlUsd": 5922653686
+        "tvlUsd": 5922656609
       },
       {
         "timestamp": 1789516800,
         "date": "2026-09-16",
-        "tvlUsd": 5729989915
+        "tvlUsd": 5729992685
       },
       {
         "timestamp": 1789603200,
         "date": "2026-09-17",
-        "tvlUsd": 5787105200
+        "tvlUsd": 5787108776
       },
       {
         "timestamp": 1789689600,
         "date": "2026-09-18",
-        "tvlUsd": 5901603509
+        "tvlUsd": 5901607200
       },
       {
         "timestamp": 1789776000,
         "date": "2026-09-19",
-        "tvlUsd": 6308074994
+        "tvlUsd": 6308078737
       },
       {
         "timestamp": 1789862400,
         "date": "2026-09-20",
-        "tvlUsd": 6178975455
+        "tvlUsd": 6178979220
       },
       {
         "timestamp": 1789948800,
         "date": "2026-09-21",
-        "tvlUsd": 6208077037
+        "tvlUsd": 6208080806
       },
       {
         "timestamp": 1790035200,
         "date": "2026-09-22",
-        "tvlUsd": 6460267585
+        "tvlUsd": 6460271611
       },
       {
         "timestamp": 1790121600,
         "date": "2026-09-23",
-        "tvlUsd": 6529618046
+        "tvlUsd": 6529622060
       },
       {
         "timestamp": 1790208000,
         "date": "2026-09-24",
-        "tvlUsd": 6395138873
+        "tvlUsd": 6395142771
       },
       {
         "timestamp": 1790294400,
         "date": "2026-09-25",
-        "tvlUsd": 6485810106
+        "tvlUsd": 6485814152
       },
       {
         "timestamp": 1790380800,
         "date": "2026-09-26",
-        "tvlUsd": 6635943960
+        "tvlUsd": 6635948185
       },
       {
         "timestamp": 1790467200,
         "date": "2026-09-27",
-        "tvlUsd": 6624108436
+        "tvlUsd": 6624112639
       },
       {
         "timestamp": 1790553600,
         "date": "2026-09-28",
-        "tvlUsd": 6637788624
+        "tvlUsd": 6637792845
       },
       {
         "timestamp": 1790640000,
         "date": "2026-09-29",
-        "tvlUsd": 6457882407
+        "tvlUsd": 6457886523
       },
       {
         "timestamp": 1790726400,
         "date": "2026-09-30",
-        "tvlUsd": 6521656810
+        "tvlUsd": 6521660933
       },
       {
         "timestamp": 1790812800,
         "date": "2026-10-01",
-        "tvlUsd": 6462569548
+        "tvlUsd": 6462573636
       },
       {
         "timestamp": 1790899200,
         "date": "2026-10-02",
-        "tvlUsd": 6510460294
+        "tvlUsd": 6510464394
       },
       {
         "timestamp": 1790985600,
         "date": "2026-10-03",
-        "tvlUsd": 6542729128
+        "tvlUsd": 6542733235
       },
       {
         "timestamp": 1791072000,
         "date": "2026-10-04",
-        "tvlUsd": 6530729153
+        "tvlUsd": 6530733292
       },
       {
         "timestamp": 1791158400,
         "date": "2026-10-05",
-        "tvlUsd": 6636327159
+        "tvlUsd": 6636331366
       },
       {
         "timestamp": 1791244800,
         "date": "2026-10-06",
-        "tvlUsd": 6619441083
+        "tvlUsd": 6619445267
       },
       {
         "timestamp": 1791331200,
         "date": "2026-10-07",
-        "tvlUsd": 6625673397
+        "tvlUsd": 6625677581
       },
       {
         "timestamp": 1791417600,
         "date": "2026-10-08",
-        "tvlUsd": 6452749707
+        "tvlUsd": 6452753737
       },
       {
         "timestamp": 1791504000,
         "date": "2026-10-09",
-        "tvlUsd": 6208570371
+        "tvlUsd": 6208574185
       },
       {
         "timestamp": 1791590400,
         "date": "2026-10-10",
-        "tvlUsd": 6201523538
+        "tvlUsd": 6201527339
       },
       {
         "timestamp": 1791676800,
         "date": "2026-10-11",
-        "tvlUsd": 6212297820
+        "tvlUsd": 6212301656
       },
       {
         "timestamp": 1791763200,
         "date": "2026-10-12",
-        "tvlUsd": 6259064734
+        "tvlUsd": 6259068612
       },
       {
         "timestamp": 1791849600,
         "date": "2026-10-13",
-        "tvlUsd": 6019218832
+        "tvlUsd": 6019222519
       },
       {
         "timestamp": 1791936000,
         "date": "2026-10-14",
-        "tvlUsd": 6053625899
+        "tvlUsd": 6053629625
       },
       {
         "timestamp": 1792022400,
         "date": "2026-10-15",
-        "tvlUsd": 5973619126
+        "tvlUsd": 5973622773
       },
       {
         "timestamp": 1792108800,
         "date": "2026-10-16",
-        "tvlUsd": 6018163373
+        "tvlUsd": 6018167062
       },
       {
         "timestamp": 1792195200,
         "date": "2026-10-17",
-        "tvlUsd": 5960909803
+        "tvlUsd": 5960913456
       },
       {
         "timestamp": 1792281600,
         "date": "2026-10-18",
-        "tvlUsd": 5932880102
+        "tvlUsd": 5932883726
       },
       {
         "timestamp": 1792368000,
         "date": "2026-10-19",
-        "tvlUsd": 5887897566
+        "tvlUsd": 5887901213
       },
       {
         "timestamp": 1792454400,
         "date": "2026-10-20",
-        "tvlUsd": 5882838332
+        "tvlUsd": 5882842013
       },
       {
         "timestamp": 1792540800,
         "date": "2026-10-21",
-        "tvlUsd": 6000984945
+        "tvlUsd": 6000988676
       },
       {
         "timestamp": 1792627200,
         "date": "2026-10-22",
-        "tvlUsd": 6014051016
+        "tvlUsd": 6014054758
       },
       {
         "timestamp": 1792713600,
         "date": "2026-10-23",
-        "tvlUsd": 5897663575
+        "tvlUsd": 5897667203
       },
       {
         "timestamp": 1792800000,
         "date": "2026-10-24",
-        "tvlUsd": 5811352129
+        "tvlUsd": 5811355729
       },
       {
         "timestamp": 1792886400,
         "date": "2026-10-25",
-        "tvlUsd": 5811628600
+        "tvlUsd": 5811632193
       },
       {
         "timestamp": 1792972800,
         "date": "2026-10-26",
-        "tvlUsd": 5740639921
+        "tvlUsd": 5740643470
       },
       {
         "timestamp": 1793059200,
         "date": "2026-10-27",
-        "tvlUsd": 5701466396
+        "tvlUsd": 5701469930
       },
       {
         "timestamp": 1793145600,
         "date": "2026-10-28",
-        "tvlUsd": 5745092875
+        "tvlUsd": 5745096423
       },
       {
         "timestamp": 1793232000,
         "date": "2026-10-29",
-        "tvlUsd": 5746495765
+        "tvlUsd": 5746499351
       },
       {
         "timestamp": 1793318400,
         "date": "2026-10-30",
-        "tvlUsd": 5394285325
+        "tvlUsd": 5394288674
       },
       {
         "timestamp": 1793404800,
         "date": "2026-10-31",
-        "tvlUsd": 5498700616
+        "tvlUsd": 5498703990
       },
       {
         "timestamp": 1793491200,
         "date": "2026-11-01",
-        "tvlUsd": 5457331400
+        "tvlUsd": 5457334749
       },
       {
         "timestamp": 1793577600,
         "date": "2026-11-02",
-        "tvlUsd": 5509886881
+        "tvlUsd": 5509890198
       },
       {
         "timestamp": 1793664000,
         "date": "2026-11-03",
-        "tvlUsd": 5451578854
+        "tvlUsd": 5451582080
       },
       {
         "timestamp": 1793750400,
         "date": "2026-11-04",
-        "tvlUsd": 5434586860
+        "tvlUsd": 5434590125
       },
       {
         "timestamp": 1793836800,
         "date": "2026-11-05",
-        "tvlUsd": 5582148327
+        "tvlUsd": 5582151680
       },
       {
         "timestamp": 1793923200,
         "date": "2026-11-06",
-        "tvlUsd": 5311571058
+        "tvlUsd": 5311574194
       },
       {
         "timestamp": 1794009600,
         "date": "2026-11-07",
-        "tvlUsd": 5278995073
+        "tvlUsd": 5278998237
       },
       {
         "timestamp": 1794096000,
         "date": "2026-11-08",
-        "tvlUsd": 5235010071
+        "tvlUsd": 5235013225
       },
       {
         "timestamp": 1794182400,
         "date": "2026-11-09",
-        "tvlUsd": 5147339476
+        "tvlUsd": 5147342514
       },
       {
         "timestamp": 1794268800,
         "date": "2026-11-10",
-        "tvlUsd": 5106194602
+        "tvlUsd": 5106197651
       },
       {
         "timestamp": 1794355200,
         "date": "2026-11-11",
-        "tvlUsd": 5082008370
+        "tvlUsd": 5082011303
       },
       {
         "timestamp": 1794441600,
         "date": "2026-11-12",
-        "tvlUsd": 5088169491
+        "tvlUsd": 5088172506
       },
       {
         "timestamp": 1794528000,
         "date": "2026-11-13",
-        "tvlUsd": 5049473022
+        "tvlUsd": 5049475902
       },
       {
         "timestamp": 1794614400,
         "date": "2026-11-14",
-        "tvlUsd": 4902473381
+        "tvlUsd": 4902476141
       },
       {
         "timestamp": 1794700800,
         "date": "2026-11-15",
-        "tvlUsd": 4672528810
+        "tvlUsd": 4672531297
       },
       {
         "timestamp": 1794787200,
         "date": "2026-11-16",
-        "tvlUsd": 4734210139
+        "tvlUsd": 4734212715
       },
       {
         "timestamp": 1794873600,
         "date": "2026-11-17",
-        "tvlUsd": 4757853094
+        "tvlUsd": 4757855682
       },
       {
         "timestamp": 1794960000,
         "date": "2026-11-18",
-        "tvlUsd": 4846938233
+        "tvlUsd": 4846940888
       },
       {
         "timestamp": 1795046400,
         "date": "2026-11-19",
-        "tvlUsd": 4761419722
+        "tvlUsd": 4761422325
       },
       {
         "timestamp": 1795132800,
         "date": "2026-11-20",
-        "tvlUsd": 4759707161
+        "tvlUsd": 4759709747
       },
       {
         "timestamp": 1795219200,
         "date": "2026-11-21",
-        "tvlUsd": 4598279638
+        "tvlUsd": 4598282074
       },
       {
         "timestamp": 1795305600,
         "date": "2026-11-22",
-        "tvlUsd": 4643357456
+        "tvlUsd": 4643359942
       },
       {
         "timestamp": 1795392000,
         "date": "2026-11-23",
-        "tvlUsd": 4665621209
+        "tvlUsd": 4665623707
       },
       {
         "timestamp": 1795478400,
         "date": "2026-11-24",
-        "tvlUsd": 4682845189
+        "tvlUsd": 4682847737
       },
       {
         "timestamp": 1795564800,
         "date": "2026-11-25",
-        "tvlUsd": 4568904667
+        "tvlUsd": 4568907134
       },
       {
         "timestamp": 1795651200,
         "date": "2026-11-26",
-        "tvlUsd": 4628397595
+        "tvlUsd": 4628400158
       },
       {
         "timestamp": 1795737600,
         "date": "2026-11-27",
-        "tvlUsd": 4674862697
+        "tvlUsd": 4674865210
       },
       {
         "timestamp": 1795824000,
         "date": "2026-11-28",
-        "tvlUsd": 4660799060
+        "tvlUsd": 4660801594
       },
       {
         "timestamp": 1795910400,
         "date": "2026-11-29",
-        "tvlUsd": 4594268700
+        "tvlUsd": 4594271196
       },
       {
         "timestamp": 1795996800,
         "date": "2026-11-30",
-        "tvlUsd": 4637371135
+        "tvlUsd": 4637373660
       },
       {
         "timestamp": 1796083200,
         "date": "2026-12-01",
-        "tvlUsd": 4687110847
+        "tvlUsd": 4687113411
       },
       {
         "timestamp": 1796169600,
         "date": "2026-12-02",
-        "tvlUsd": 4702317349
+        "tvlUsd": 4702319911
       },
       {
         "timestamp": 1796256000,
         "date": "2026-12-03",
-        "tvlUsd": 4665474290
+        "tvlUsd": 4665476786
       },
       {
         "timestamp": 1796342400,
         "date": "2026-12-04",
-        "tvlUsd": 4490234607
+        "tvlUsd": 4490237043
       },
       {
         "timestamp": 1796428800,
         "date": "2026-12-05",
-        "tvlUsd": 4002211372
+        "tvlUsd": 4002213430
       },
       {
         "timestamp": 1796515200,
         "date": "2026-12-06",
-        "tvlUsd": 4035415718
+        "tvlUsd": 4035417737
       },
       {
         "timestamp": 1796601600,
         "date": "2026-12-07",
-        "tvlUsd": 4181500178
+        "tvlUsd": 4181502356
       },
       {
         "timestamp": 1796688000,
         "date": "2026-12-08",
-        "tvlUsd": 4119391970
+        "tvlUsd": 4108922256
+      },
+      {
+        "timestamp": 1796774400,
+        "date": "2026-12-09",
+        "tvlUsd": 4163270214
       }
     ]
   },
@@ -857,8 +857,8 @@
       "label": "Solana JSON-RPC",
       "url": "https://api.mainnet-beta.solana.com",
       "state": "degraded",
-      "fetchedAt": "2026-12-08T18:42:53.119Z",
-      "latencyMs": 6868,
+      "fetchedAt": "2026-12-09T11:38:53.205Z",
+      "latencyMs": 5384,
       "error": "Block fee sample was unavailable"
     },
     {
@@ -866,8 +866,8 @@
       "label": "CoinGecko keyless API",
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
       "state": "ok",
-      "fetchedAt": "2026-12-08T18:42:46.332Z",
-      "latencyMs": 80,
+      "fetchedAt": "2026-12-09T11:38:47.879Z",
+      "latencyMs": 57,
       "error": null
     },
     {
@@ -875,8 +875,8 @@
       "label": "DeFiLlama TVL, stablecoins, volumes and fees",
       "url": "https://api.llama.fi/v2/historicalChainTvl/Solana",
       "state": "ok",
-      "fetchedAt": "2026-12-08T18:42:46.486Z",
-      "latencyMs": 233,
+      "fetchedAt": "2026-12-09T11:38:48.237Z",
+      "latencyMs": 414,
       "error": null
     },
     {
@@ -885,7 +885,7 @@
       "url": "https://solana.com/news/rss.xml",
       "state": "unavailable",
       "fetchedAt": null,
-      "latencyMs": 51,
+      "latencyMs": 87,
       "error": "HTTP 429 from solana.com"
     },
     {
@@ -893,8 +893,8 @@
       "label": "Solana Improvement Documents",
       "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md",
       "state": "ok",
-      "fetchedAt": "2026-12-08T18:42:46.302Z",
-      "latencyMs": 45,
+      "fetchedAt": "2026-12-09T11:38:48.246Z",
+      "latencyMs": 417,
       "error": null
     }
   ],
