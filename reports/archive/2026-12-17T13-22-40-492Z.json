@@ -1,0 +1,907 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "generatedAt": "2026-12-17T13:22:40.492Z",
+    "refreshIntervalSeconds": 60,
+    "buildDurationMs": 6142,
+    "overallState": "degraded"
+  },
+  "network": {
+    "health": "ok",
+    "slot": 482620724,
+    "blockHeight": 460622758,
+    "transactionCount": 571608578750,
+    "totalTps": 1926.28,
+    "nonVoteTps": 1926.28,
+    "slotTimeMs": 214.86,
+    "epoch": 1117,
+    "epochProgressPct": 17.76,
+    "slotsRemaining": 355276,
+    "medianTransactionFeeLamports": null,
+    "medianPriorityFeeMicroLamports": 0,
+    "circulatingSupplySol": 595652608.67,
+    "totalSupplySol": 639435533.06,
+    "sampledActiveSigners": null,
+    "sampleWindowSlots": 3351
+  },
+  "validators": {
+    "activeCount": 639,
+    "delinquentCount": 44,
+    "delinquentStakePct": 0.012,
+    "activeStakeSol": 413083380.29,
+    "delinquentStakeSol": 50206,
+    "top10StakePct": 25.14,
+    "superminorityValidatorCount": 18,
+    "weightedCommissionPct": 26.76,
+    "top": [
+      {
+        "voteAccount": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
+        "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
+        "stakeSol": 16516919.33,
+        "stakeSharePct": 3.998,
+        "commissionPct": 7,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
+        "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
+        "stakeSol": 16375157.98,
+        "stakeSharePct": 3.964,
+        "commissionPct": 0,
+        "lastVote": 482620718,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
+        "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
+        "stakeSol": 11059285.65,
+        "stakeSharePct": 2.677,
+        "commissionPct": 0,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
+        "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
+        "stakeSol": 10366289.07,
+        "stakeSharePct": 2.509,
+        "commissionPct": 10,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
+        "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
+        "stakeSol": 9980526.6,
+        "stakeSharePct": 2.416,
+        "commissionPct": 0,
+        "lastVote": 482620718,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
+        "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
+        "stakeSol": 9151826.12,
+        "stakeSharePct": 2.215,
+        "commissionPct": 7,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
+        "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
+        "stakeSol": 8907483.03,
+        "stakeSharePct": 2.156,
+        "commissionPct": 5,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
+        "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
+        "stakeSol": 8073209.4,
+        "stakeSharePct": 1.954,
+        "commissionPct": 7,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
+        "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
+        "stakeSol": 6932690.72,
+        "stakeSharePct": 1.678,
+        "commissionPct": 0,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
+        "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
+        "stakeSol": 6498498.25,
+        "stakeSharePct": 1.573,
+        "commissionPct": 5,
+        "lastVote": 482620723,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
+        "identity": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
+        "stakeSol": 6182549.23,
+        "stakeSharePct": 1.497,
+        "commissionPct": 10,
+        "lastVote": 482620719,
+        "delinquent": false
+      },
+      {
+        "voteAccount": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
+        "identity": "Fc6NNdS2j3EmrWbU6Uqt6wsKB5ef72NjaWfNxKYbULGD",
+        "stakeSol": 4623043.97,
+        "stakeSharePct": 1.119,
+        "commissionPct": 5,
+        "lastVote": 482620716,
+        "delinquent": false
+      }
+    ]
+  },
+  "market": {
+    "solPriceUsd": 57.09,
+    "solChange24hPct": 3.7854016579042242,
+    "solMarketCapUsd": 34020375977.43771,
+    "solVolume24hUsd": 2304668708.912194,
+    "tvlUsd": 3979034749.483955,
+    "tvlChange1dPct": 2.3,
+    "stablecoinSupplyUsd": 12610871889.118961,
+    "dexVolume24hUsd": 1135754118.76,
+    "dexChange1dPct": 6.26,
+    "ecosystemFees24hUsd": 6013939.049999997,
+    "networkFees24hUsd": 301343,
+    "mevTips24hUsd": 79197,
+    "realEconomicValue24hUsd": 380540,
+    "rwaTvlUsd": 283097343.58,
+    "tokenizedEquitiesTvlUsd": null
+  },
+  "ecosystem": {
+    "topProtocols": [
+      {
+        "name": "Jupiter Lend",
+        "category": "Lending",
+        "tvlUsd": 907741896.1180577,
+        "change1dPct": 2.624554401847874,
+        "change7dPct": 1.6567169142286104,
+        "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+      },
+      {
+        "name": "Kamino Lend",
+        "category": "Lending",
+        "tvlUsd": 858320340.7162952,
+        "change1dPct": 0.9399748163019268,
+        "change7dPct": -15.484037093345975,
+        "url": "https://kamino.com/"
+      },
+      {
+        "name": "Sanctum Validator LSTs",
+        "category": "Liquid Staking",
+        "tvlUsd": 723652194.5193604,
+        "change1dPct": 2.6888645602172403,
+        "change7dPct": -6.880056033290359,
+        "url": "https://www.sanctum.so"
+      },
+      {
+        "name": "Raydium AMM",
+        "category": "Dexs",
+        "tvlUsd": 643810641.5126152,
+        "change1dPct": 1.6958477419723579,
+        "change7dPct": -5.4113000405112786,
+        "url": "https://raydium.io"
+      },
+      {
+        "name": "Jito Liquid Staking",
+        "category": "Liquid Staking",
+        "tvlUsd": 569540547.2318574,
+        "change1dPct": 3.027650516720385,
+        "change7dPct": -5.243661494955063,
+        "url": "https://jito.network"
+      },
+      {
+        "name": "Jupiter Perpetual Exchange",
+        "category": "Derivatives",
+        "tvlUsd": 519304051.91087276,
+        "change1dPct": 3.266578096211248,
+        "change7dPct": -0.24125201241361083,
+        "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+      },
+      {
+        "name": "Binance Staked SOL",
+        "category": "Liquid Staking",
+        "tvlUsd": 489981789.3897253,
+        "change1dPct": 3.126469804148087,
+        "change7dPct": -8.122997303300366,
+        "url": "https://www.binance.com/en/solana-staking"
+      },
+      {
+        "name": "Sentora Curator",
+        "category": "Risk Curators",
+        "tvlUsd": 355522582.6369863,
+        "change1dPct": 0.4842277646104378,
+        "change7dPct": 1.710553637940322,
+        "url": "https://sentora.com/"
+      },
+      {
+        "name": "CCIP",
+        "category": "Bridge",
+        "tvlUsd": 307320276.3186423,
+        "change1dPct": 1.3755045384789213,
+        "change7dPct": 5.138947943426999,
+        "url": "https://chain.link/cross-chain"
+      },
+      {
+        "name": "Jupiter Staked SOL",
+        "category": "Liquid Staking",
+        "tvlUsd": 275062082.8707548,
+        "change1dPct": 3.631846638053716,
+        "change7dPct": -4.033011717091469,
+        "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+      },
+      {
+        "name": "Huma",
+        "category": "RWA",
+        "tvlUsd": 246650327.0435508,
+        "change1dPct": 2.4657366352418535,
+        "change7dPct": -2.2671791493368545,
+        "url": "https://app.huma.finance"
+      },
+      {
+        "name": "Orca DEX",
+        "category": "Dexs",
+        "tvlUsd": 195645320.8272656,
+        "change1dPct": 1.2661111614445986,
+        "change7dPct": -2.1411646080333497,
+        "url": "https://www.orca.so"
+      },
+      {
+        "name": "PumpSwap",
+        "category": "Dexs",
+        "tvlUsd": 187533455.5661126,
+        "change1dPct": 3.0640979448014463,
+        "change7dPct": -11.465498535519785,
+        "url": "https://swap.pump.fun"
+      },
+      {
+        "name": "Solstice",
+        "category": "Basis Trading",
+        "tvlUsd": 185120105.25386027,
+        "change1dPct": 0.0010618518786031927,
+        "change7dPct": -0.1983093543149863,
+        "url": "https://solstice.finance/"
+      },
+      {
+        "name": "Marinade Native",
+        "category": "Staking Pool",
+        "tvlUsd": 139817334.88545102,
+        "change1dPct": 2.224063517820852,
+        "change7dPct": -7.589088537054707,
+        "url": "https://app.marinade.finance/"
+      }
+    ],
+    "rwaProtocols": [
+      {
+        "name": "Huma",
+        "category": "RWA",
+        "tvlUsd": 246650327.0435508,
+        "change1dPct": 2.4657366352418535,
+        "change7dPct": -2.2671791493368545,
+        "url": "https://app.huma.finance"
+      },
+      {
+        "name": "Ethena USDtb",
+        "category": "RWA",
+        "tvlUsd": 30266649.32916369,
+        "change1dPct": 0.32184303244380885,
+        "change7dPct": 9.741338359983388,
+        "url": "https://usdtb.money"
+      },
+      {
+        "name": "Exceed Finance exUSDC",
+        "category": "RWA",
+        "tvlUsd": 2202065.7021786417,
+        "change1dPct": 0.036039625418979426,
+        "change7dPct": 16.087573515011172,
+        "url": "https://www.exceed.finance/"
+      },
+      {
+        "name": "Mansory",
+        "category": "RWA",
+        "tvlUsd": 2192027.0177489673,
+        "change1dPct": 0.8970668461373918,
+        "change7dPct": -1.115916575886743,
+        "url": "https://www.mansory.com/"
+      },
+      {
+        "name": "Byzanlink RWA Markets",
+        "category": "RWA",
+        "tvlUsd": 964754.922117508,
+        "change1dPct": -0.0023411949224225737,
+        "change7dPct": 0.211457373003185,
+        "url": "https://markets.byzanlink.com"
+      },
+      {
+        "name": "Solayer USD",
+        "category": "RWA",
+        "tvlUsd": 634792.3466470189,
+        "change1dPct": 0.003506337925983871,
+        "change7dPct": -0.017749866473877773,
+        "url": "https://solayer.org"
+      },
+      {
+        "name": "Credible Finance",
+        "category": "RWA",
+        "tvlUsd": 101891.5358823468,
+        "change1dPct": -16.413992181286062,
+        "change7dPct": -30.411217343346436,
+        "url": "https://credible.finance/"
+      },
+      {
+        "name": "International Stable Currency",
+        "category": "RWA",
+        "tvlUsd": 73572.9481924135,
+        "change1dPct": -0.5575704535660861,
+        "change7dPct": -94.5421983220186,
+        "url": ""
+      },
+      {
+        "name": "TruCore",
+        "category": "RWA",
+        "tvlUsd": 11261.737618810623,
+        "change1dPct": -0.008260371532003319,
+        "change7dPct": 0.6566696598640647,
+        "url": "https://app.truyields.com"
+      },
+      {
+        "name": "Credix",
+        "category": "RWA",
+        "tvlUsd": 0.9998218135105199,
+        "change1dPct": -0.006463395683283579,
+        "change7dPct": -0.010593500218448071,
+        "url": "https://credix.finance"
+      }
+    ],
+    "news": [],
+    "upgrades": [
+      {
+        "id": "SIMD-0326",
+        "title": "Alpenglow",
+        "status": "Review",
+        "summary": "Votor and Rotor redesign consensus and block propagation to target faster finality.",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md",
+        "updatedAt": "2025-07-25"
+      },
+      {
+        "id": "SIMD-0525",
+        "title": "Reduce Slot Times",
+        "status": "Activated",
+        "summary": "Proposes staged reductions from 400 ms slots toward a 200 ms target.",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0525-reduce-slot-times.md",
+        "updatedAt": "2026-05-01"
+      }
+    ]
+  },
+  "history": {
+    "tvl": [
+      {
+        "timestamp": 1789776000,
+        "date": "2026-09-19",
+        "tvlUsd": 6308078736
+      },
+      {
+        "timestamp": 1789862400,
+        "date": "2026-09-20",
+        "tvlUsd": 6178979220
+      },
+      {
+        "timestamp": 1789948800,
+        "date": "2026-09-21",
+        "tvlUsd": 6208080806
+      },
+      {
+        "timestamp": 1790035200,
+        "date": "2026-09-22",
+        "tvlUsd": 6460271611
+      },
+      {
+        "timestamp": 1790121600,
+        "date": "2026-09-23",
+        "tvlUsd": 6529622060
+      },
+      {
+        "timestamp": 1790208000,
+        "date": "2026-09-24",
+        "tvlUsd": 6395142772
+      },
+      {
+        "timestamp": 1790294400,
+        "date": "2026-09-25",
+        "tvlUsd": 6485814152
+      },
+      {
+        "timestamp": 1790380800,
+        "date": "2026-09-26",
+        "tvlUsd": 6635948185
+      },
+      {
+        "timestamp": 1790467200,
+        "date": "2026-09-27",
+        "tvlUsd": 6624112639
+      },
+      {
+        "timestamp": 1790553600,
+        "date": "2026-09-28",
+        "tvlUsd": 6637792844
+      },
+      {
+        "timestamp": 1790640000,
+        "date": "2026-09-29",
+        "tvlUsd": 6457886522
+      },
+      {
+        "timestamp": 1790726400,
+        "date": "2026-09-30",
+        "tvlUsd": 6521660933
+      },
+      {
+        "timestamp": 1790812800,
+        "date": "2026-10-01",
+        "tvlUsd": 6462573635
+      },
+      {
+        "timestamp": 1790899200,
+        "date": "2026-10-02",
+        "tvlUsd": 6510464394
+      },
+      {
+        "timestamp": 1790985600,
+        "date": "2026-10-03",
+        "tvlUsd": 6542733235
+      },
+      {
+        "timestamp": 1791072000,
+        "date": "2026-10-04",
+        "tvlUsd": 6530733292
+      },
+      {
+        "timestamp": 1791158400,
+        "date": "2026-10-05",
+        "tvlUsd": 6636331366
+      },
+      {
+        "timestamp": 1791244800,
+        "date": "2026-10-06",
+        "tvlUsd": 6619445266
+      },
+      {
+        "timestamp": 1791331200,
+        "date": "2026-10-07",
+        "tvlUsd": 6625677581
+      },
+      {
+        "timestamp": 1791417600,
+        "date": "2026-10-08",
+        "tvlUsd": 6452753738
+      },
+      {
+        "timestamp": 1791504000,
+        "date": "2026-10-09",
+        "tvlUsd": 6208574184
+      },
+      {
+        "timestamp": 1791590400,
+        "date": "2026-10-10",
+        "tvlUsd": 6201527339
+      },
+      {
+        "timestamp": 1791676800,
+        "date": "2026-10-11",
+        "tvlUsd": 6212301656
+      },
+      {
+        "timestamp": 1791763200,
+        "date": "2026-10-12",
+        "tvlUsd": 6259068611
+      },
+      {
+        "timestamp": 1791849600,
+        "date": "2026-10-13",
+        "tvlUsd": 6019222518
+      },
+      {
+        "timestamp": 1791936000,
+        "date": "2026-10-14",
+        "tvlUsd": 6053629625
+      },
+      {
+        "timestamp": 1792022400,
+        "date": "2026-10-15",
+        "tvlUsd": 5973622772
+      },
+      {
+        "timestamp": 1792108800,
+        "date": "2026-10-16",
+        "tvlUsd": 6018167062
+      },
+      {
+        "timestamp": 1792195200,
+        "date": "2026-10-17",
+        "tvlUsd": 5960913457
+      },
+      {
+        "timestamp": 1792281600,
+        "date": "2026-10-18",
+        "tvlUsd": 5932883726
+      },
+      {
+        "timestamp": 1792368000,
+        "date": "2026-10-19",
+        "tvlUsd": 5887901213
+      },
+      {
+        "timestamp": 1792454400,
+        "date": "2026-10-20",
+        "tvlUsd": 5882842014
+      },
+      {
+        "timestamp": 1792540800,
+        "date": "2026-10-21",
+        "tvlUsd": 6000988676
+      },
+      {
+        "timestamp": 1792627200,
+        "date": "2026-10-22",
+        "tvlUsd": 6014054758
+      },
+      {
+        "timestamp": 1792713600,
+        "date": "2026-10-23",
+        "tvlUsd": 5897667202
+      },
+      {
+        "timestamp": 1792800000,
+        "date": "2026-10-24",
+        "tvlUsd": 5811355729
+      },
+      {
+        "timestamp": 1792886400,
+        "date": "2026-10-25",
+        "tvlUsd": 5811632193
+      },
+      {
+        "timestamp": 1792972800,
+        "date": "2026-10-26",
+        "tvlUsd": 5740643469
+      },
+      {
+        "timestamp": 1793059200,
+        "date": "2026-10-27",
+        "tvlUsd": 5701469929
+      },
+      {
+        "timestamp": 1793145600,
+        "date": "2026-10-28",
+        "tvlUsd": 5745096423
+      },
+      {
+        "timestamp": 1793232000,
+        "date": "2026-10-29",
+        "tvlUsd": 5746499351
+      },
+      {
+        "timestamp": 1793318400,
+        "date": "2026-10-30",
+        "tvlUsd": 5394288673
+      },
+      {
+        "timestamp": 1793404800,
+        "date": "2026-10-31",
+        "tvlUsd": 5498703990
+      },
+      {
+        "timestamp": 1793491200,
+        "date": "2026-11-01",
+        "tvlUsd": 5457334749
+      },
+      {
+        "timestamp": 1793577600,
+        "date": "2026-11-02",
+        "tvlUsd": 5509890198
+      },
+      {
+        "timestamp": 1793664000,
+        "date": "2026-11-03",
+        "tvlUsd": 5451582080
+      },
+      {
+        "timestamp": 1793750400,
+        "date": "2026-11-04",
+        "tvlUsd": 5434590125
+      },
+      {
+        "timestamp": 1793836800,
+        "date": "2026-11-05",
+        "tvlUsd": 5582151681
+      },
+      {
+        "timestamp": 1793923200,
+        "date": "2026-11-06",
+        "tvlUsd": 5311574194
+      },
+      {
+        "timestamp": 1794009600,
+        "date": "2026-11-07",
+        "tvlUsd": 5278998238
+      },
+      {
+        "timestamp": 1794096000,
+        "date": "2026-11-08",
+        "tvlUsd": 5235013225
+      },
+      {
+        "timestamp": 1794182400,
+        "date": "2026-11-09",
+        "tvlUsd": 5147342514
+      },
+      {
+        "timestamp": 1794268800,
+        "date": "2026-11-10",
+        "tvlUsd": 5106197651
+      },
+      {
+        "timestamp": 1794355200,
+        "date": "2026-11-11",
+        "tvlUsd": 5082011303
+      },
+      {
+        "timestamp": 1794441600,
+        "date": "2026-11-12",
+        "tvlUsd": 5088172505
+      },
+      {
+        "timestamp": 1794528000,
+        "date": "2026-11-13",
+        "tvlUsd": 5049475901
+      },
+      {
+        "timestamp": 1794614400,
+        "date": "2026-11-14",
+        "tvlUsd": 4902476142
+      },
+      {
+        "timestamp": 1794700800,
+        "date": "2026-11-15",
+        "tvlUsd": 4672531296
+      },
+      {
+        "timestamp": 1794787200,
+        "date": "2026-11-16",
+        "tvlUsd": 4734212715
+      },
+      {
+        "timestamp": 1794873600,
+        "date": "2026-11-17",
+        "tvlUsd": 4757855682
+      },
+      {
+        "timestamp": 1794960000,
+        "date": "2026-11-18",
+        "tvlUsd": 4846940888
+      },
+      {
+        "timestamp": 1795046400,
+        "date": "2026-11-19",
+        "tvlUsd": 4761422325
+      },
+      {
+        "timestamp": 1795132800,
+        "date": "2026-11-20",
+        "tvlUsd": 4759709747
+      },
+      {
+        "timestamp": 1795219200,
+        "date": "2026-11-21",
+        "tvlUsd": 4598282074
+      },
+      {
+        "timestamp": 1795305600,
+        "date": "2026-11-22",
+        "tvlUsd": 4643359942
+      },
+      {
+        "timestamp": 1795392000,
+        "date": "2026-11-23",
+        "tvlUsd": 4665623707
+      },
+      {
+        "timestamp": 1795478400,
+        "date": "2026-11-24",
+        "tvlUsd": 4682847737
+      },
+      {
+        "timestamp": 1795564800,
+        "date": "2026-11-25",
+        "tvlUsd": 4568907134
+      },
+      {
+        "timestamp": 1795651200,
+        "date": "2026-11-26",
+        "tvlUsd": 4628400158
+      },
+      {
+        "timestamp": 1795737600,
+        "date": "2026-11-27",
+        "tvlUsd": 4674865210
+      },
+      {
+        "timestamp": 1795824000,
+        "date": "2026-11-28",
+        "tvlUsd": 4660801595
+      },
+      {
+        "timestamp": 1795910400,
+        "date": "2026-11-29",
+        "tvlUsd": 4594271196
+      },
+      {
+        "timestamp": 1795996800,
+        "date": "2026-11-30",
+        "tvlUsd": 4637373660
+      },
+      {
+        "timestamp": 1796083200,
+        "date": "2026-12-01",
+        "tvlUsd": 4687113411
+      },
+      {
+        "timestamp": 1796169600,
+        "date": "2026-12-02",
+        "tvlUsd": 4702319911
+      },
+      {
+        "timestamp": 1796256000,
+        "date": "2026-12-03",
+        "tvlUsd": 4665476786
+      },
+      {
+        "timestamp": 1796342400,
+        "date": "2026-12-04",
+        "tvlUsd": 4490237043
+      },
+      {
+        "timestamp": 1796428800,
+        "date": "2026-12-05",
+        "tvlUsd": 4002213430
+      },
+      {
+        "timestamp": 1796515200,
+        "date": "2026-12-06",
+        "tvlUsd": 4035417737
+      },
+      {
+        "timestamp": 1796601600,
+        "date": "2026-12-07",
+        "tvlUsd": 4181502356
+      },
+      {
+        "timestamp": 1796688000,
+        "date": "2026-12-08",
+        "tvlUsd": 4108922256
+      },
+      {
+        "timestamp": 1796774400,
+        "date": "2026-12-09",
+        "tvlUsd": 4145946368
+      },
+      {
+        "timestamp": 1796860800,
+        "date": "2026-12-10",
+        "tvlUsd": 4256378494
+      },
+      {
+        "timestamp": 1796947200,
+        "date": "2026-12-11",
+        "tvlUsd": 4028405502
+      },
+      {
+        "timestamp": 1797033600,
+        "date": "2026-12-12",
+        "tvlUsd": 3998371271
+      },
+      {
+        "timestamp": 1797120000,
+        "date": "2026-12-13",
+        "tvlUsd": 4004434512
+      },
+      {
+        "timestamp": 1797206400,
+        "date": "2026-12-14",
+        "tvlUsd": 4006810080
+      },
+      {
+        "timestamp": 1797292800,
+        "date": "2026-12-15",
+        "tvlUsd": 3899434043
+      },
+      {
+        "timestamp": 1797379200,
+        "date": "2026-12-16",
+        "tvlUsd": 3863018156
+      },
+      {
+        "timestamp": 1797465600,
+        "date": "2026-12-17",
+        "tvlUsd": 3951834311
+      }
+    ]
+  },
+  "anomalies": [
+    {
+      "id": "source-degradation",
+      "severity": "info",
+      "metric": "sources",
+      "title": "One or more data sources are unavailable",
+      "detail": "1 collector failed. Missing values remain null.",
+      "observed": 1,
+      "threshold": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "solana-rpc",
+      "label": "Solana JSON-RPC",
+      "url": "https://api.mainnet-beta.solana.com",
+      "state": "degraded",
+      "fetchedAt": "2026-12-17T13:22:40.492Z",
+      "latencyMs": 6142,
+      "error": "Block fee sample was unavailable"
+    },
+    {
+      "id": "coingecko",
+      "label": "CoinGecko keyless API",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "state": "ok",
+      "fetchedAt": "2026-12-17T13:22:34.391Z",
+      "latencyMs": 40,
+      "error": null
+    },
+    {
+      "id": "defillama",
+      "label": "DeFiLlama TVL, stablecoins, volumes and fees",
+      "url": "https://api.llama.fi/v2/historicalChainTvl/Solana",
+      "state": "ok",
+      "fetchedAt": "2026-12-17T13:22:34.665Z",
+      "latencyMs": 313,
+      "error": null
+    },
+    {
+      "id": "solana-news",
+      "label": "Solana official news RSS",
+      "url": "https://solana.com/news/rss.xml",
+      "state": "unavailable",
+      "fetchedAt": null,
+      "latencyMs": 70,
+      "error": "HTTP 429 from solana.com"
+    },
+    {
+      "id": "simd",
+      "label": "Solana Improvement Documents",
+      "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md",
+      "state": "ok",
+      "fetchedAt": "2026-12-17T13:22:34.393Z",
+      "latencyMs": 36,
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Daily active addresses require an indexed transaction dataset. Public RPC cannot calculate a full-day unique count within a low-maintenance request budget, so the report exposes sampled active signers instead.",
+    "Automated Dune extraction and X sentiment require credentials or a licensed data feed. Both remain optional integrations and never block the keyless report.",
+    "Tokenized equity activity uses xStocks TVL as a public proxy. Trade volume by tokenized equity requires a dedicated indexer.",
+    "Validator commission values are current snapshots. Persistent commission-change history requires durable storage or scheduled report archives."
+  ]
+}
