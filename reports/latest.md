@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated: 2026-12-31T19:58:28.167Z
+Generated: 2027-01-01T07:10:18.521Z
 
 Overall collector state: **DEGRADED**
 
@@ -8,13 +8,13 @@ Overall collector state: **DEGRADED**
 
 | Metric | Value |
 | --- | ---: |
-| SOL price | $59.41 |
-| SOL 24h change | 1.15% |
-| Solana TVL | $4.08B |
-| Stablecoin supply | $12.3B |
-| DEX volume, 24h | $1.25B |
-| Real Economic Value, 24h | $437.45K |
-| RWA TVL | $325.85M |
+| SOL price | $60.09 |
+| SOL 24h change | -1.17% |
+| Solana TVL | $4.1B |
+| Stablecoin supply | $12.28B |
+| DEX volume, 24h | $1.33B |
+| Real Economic Value, 24h | $436.83K |
+| RWA TVL | $316.57M |
 | Tokenized equities TVL proxy | Unavailable |
 
 ## Network
@@ -22,13 +22,13 @@ Overall collector state: **DEGRADED**
 | Metric | Value |
 | --- | ---: |
 | Health | ok |
-| Total TPS | 2,088.1 |
-| Non-vote TPS | 2,088.1 |
-| Average slot time | 216 ms |
-| Slot | 488,318,489 |
-| Block height | 466,317,081 |
+| Total TPS | 2,072.25 |
+| Non-vote TPS | 2,072.25 |
+| Average slot time | 217 ms |
+| Slot | 488,504,884 |
+| Block height | 466,503,388 |
 | Epoch | 1,130 |
-| Epoch progress | 36.69% |
+| Epoch progress | 79.83% |
 | Median sampled transaction fee | Unavailable |
 
 ## Validators
@@ -62,21 +62,21 @@ Overall collector state: **DEGRADED**
 
 | Protocol | Category | Solana TVL | 24h |
 | --- | --- | ---: | ---: |
-| [Jupiter Lend](https://jup.ag/?ref=f6y1ryr2snn3) | Lending | $921.65M | -0.04% |
-| [Kamino Lend](https://kamino.com/) | Lending | $852M | 0.74% |
-| [Sanctum Validator LSTs](https://www.sanctum.so) | Liquid Staking | $751.55M | -0.19% |
-| [Raydium AMM](https://raydium.io) | Dexs | $667.54M | -0.98% |
-| [Jito Liquid Staking](https://jito.network) | Liquid Staking | $576.51M | -0.15% |
-| [Jupiter Perpetual Exchange](https://jup.ag/?ref=f6y1ryr2snn3) | Derivatives | $547.83M | 0.27% |
-| [Binance Staked SOL](https://www.binance.com/en/solana-staking) | Liquid Staking | $520.14M | -0.80% |
-| [Sentora Curator](https://sentora.com/) | Risk Curators | $359.2M | 0.27% |
-| [CCIP](https://chain.link/cross-chain) | Bridge | $319.11M | 0.18% |
-| [Huma](https://app.huma.finance) | RWA | $288.88M | 0.37% |
-| [Jupiter Staked SOL](https://jup.ag/?ref=f6y1ryr2snn3) | Liquid Staking | $285.08M | 1.09% |
-| [PumpSwap](https://swap.pump.fun) | Dexs | $220.49M | 1.79% |
-| [Orca DEX](https://www.orca.so) | Dexs | $197.7M | 0.55% |
-| [Solstice](https://solstice.finance/) | Basis Trading | $185.14M | 0.02% |
-| [Marinade Native](https://app.marinade.finance/) | Staking Pool | $144.38M | 0.71% |
+| [Jupiter Lend](https://jup.ag/?ref=f6y1ryr2snn3) | Lending | $926.48M | 26.04% |
+| [Kamino Lend](https://kamino.com/) | Lending | $856.28M | -0.29% |
+| [Sanctum Validator LSTs](https://www.sanctum.so) | Liquid Staking | $761.2M | -2.06% |
+| [Raydium AMM](https://raydium.io) | Dexs | $673.84M | -2.37% |
+| [Jito Liquid Staking](https://jito.network) | Liquid Staking | $581.69M | -2.23% |
+| [Jupiter Perpetual Exchange](https://jup.ag/?ref=f6y1ryr2snn3) | Derivatives | $551.59M | -2.47% |
+| [Binance Staked SOL](https://www.binance.com/en/solana-staking) | Liquid Staking | $526.15M | -1.80% |
+| [Sentora Curator](https://sentora.com/) | Risk Curators | $359.51M | -0.42% |
+| [CCIP](https://chain.link/cross-chain) | Bridge | $318.6M | -0.66% |
+| [Jupiter Staked SOL](https://jup.ag/?ref=f6y1ryr2snn3) | Liquid Staking | $287.7M | -2.20% |
+| [Huma](https://app.huma.finance) | RWA | $279.61M | 1.77% |
+| [PumpSwap](https://swap.pump.fun) | Dexs | $216.03M | -2.55% |
+| [Orca DEX](https://www.orca.so) | Dexs | $196.85M | -0.61% |
+| [Solstice](https://solstice.finance/) | Basis Trading | $185.09M | -0.02% |
+| [Marinade Native](https://app.marinade.finance/) | Staking Pool | $146.33M | -2.13% |
 
 ## Ecosystem news
 
@@ -90,11 +90,11 @@ Overall collector state: **DEGRADED**
 
 | Source | State | Fetched |
 | --- | --- | --- |
-| [Solana JSON-RPC](https://api.mainnet-beta.solana.com) | degraded | 2026-12-31T19:58:28.167Z |
-| [CoinGecko keyless API](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true) | ok | 2026-12-31T19:58:21.180Z |
-| [DeFiLlama TVL, stablecoins, volumes and fees](https://api.llama.fi/v2/historicalChainTvl/Solana) | ok | 2026-12-31T19:58:21.381Z |
+| [Solana JSON-RPC](https://api.mainnet-beta.solana.com) | degraded | 2027-01-01T07:10:18.521Z |
+| [CoinGecko keyless API](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true) | ok | 2027-01-01T07:10:11.237Z |
+| [DeFiLlama TVL, stablecoins, volumes and fees](https://api.llama.fi/v2/historicalChainTvl/Solana) | ok | 2027-01-01T07:10:11.464Z |
 | [Solana official news RSS](https://solana.com/news/rss.xml) | unavailable | Unavailable |
-| [Solana Improvement Documents](https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md) | ok | 2026-12-31T19:58:21.224Z |
+| [Solana Improvement Documents](https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md) | ok | 2027-01-01T07:10:11.215Z |
 
 ## Known limitations
 
